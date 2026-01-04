@@ -1,0 +1,12 @@
+version: 2
+
+models:
+  - name: stg_sap__customers
+    description: >
+      This model contains customers, sourced form the SAP system <<SAP>>,
+
+      Additional description here!
+
+    columns:
+      - name: state 
+        description: The state where the customer currently **lives**
